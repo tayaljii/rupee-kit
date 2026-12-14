@@ -1,0 +1,24 @@
+{
+  "name": "rupee-kit",
+  "version": "0.1.0",
+  "description": "Small helpers for Indian invoices: INR formatting, amount in words, GST split, GSTIN/PAN checks and financial year",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "index.d.ts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["india", "inr", "rupee", "gst", "gstin", "pan", "invoice", "amount-in-words", "financial-year"],
+  "author": "Om Tayal",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
